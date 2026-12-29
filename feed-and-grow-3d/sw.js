@@ -1,4 +1,4 @@
-const CACHE_NAME = 'feed-grow-ocean3d-v10';
+const CACHE_NAME = 'feed-grow-ocean3d-v11';
 const PRECACHE = [
   './',
   './index.html',

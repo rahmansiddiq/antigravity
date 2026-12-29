@@ -1,7 +1,7 @@
 {
   "name": "Apex Hunter: Deep Sea Evolution",
   "short_name": "Apex Hunter",
-  "description": "Game bertahan hidup ikan 3D: 34 spesies, 4 kedalaman laut, mode cerita dan bebas.",
+  "description": "Game bertahan hidup ikan 3D: 42 spesies, 4 kedalaman laut, mode cerita dan bebas.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
