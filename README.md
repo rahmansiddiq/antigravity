@@ -16,3 +16,4 @@ https://rahmansiddiq.github.io/antigravity/
 - Tekstur pasir, batu, dan langit HDR: Poly Haven (CC0).
 - `spined_coral.glb`: "Spined Sea Coral" oleh RubaQewar, Sketchfab, CC BY 4.0.
 - `great_white_hq.glb`: model bawaan versi sebelumnya; berkasnya tidak mencantumkan pembuat atau lisensi.
+- Huruf Saira: Omnibus-Type, SIL Open Font License 1.1.
