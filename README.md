@@ -10,3 +10,9 @@ Repositori khusus untuk seluruh game dan aplikasi yang dibangun bersama Antigrav
 
 ## Portal Utama
 https://rahmansiddiq.github.io/antigravity/
+
+## Kredit Aset Feed & Grow: Ocean 3D
+- Model ikan, karang, batu, kelp, kapal karam, dan daging: dibuat khusus untuk game ini.
+- Tekstur pasir, batu, dan langit HDR: Poly Haven (CC0).
+- `spined_coral.glb`: "Spined Sea Coral" oleh RubaQewar, Sketchfab, CC BY 4.0.
+- `great_white_hq.glb`: model bawaan versi sebelumnya; berkasnya tidak mencantumkan pembuat atau lisensi.
