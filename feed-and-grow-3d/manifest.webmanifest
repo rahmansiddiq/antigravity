@@ -1,0 +1,31 @@
+{
+  "name": "Feed & Grow: Ocean 3D — iPad Edition",
+  "short_name": "Feed & Grow 3D",
+  "description": "Game bertahan hidup ikan laut 3D realistis dengan 34 spesies asli (6 tingkatan), Buku Jenis Ikan 3D, Mode Story & Bebas, dan 4 bioma laut.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061824",
+  "theme_color": "#061824",
+  "categories": ["games", "entertainment", "education"],
+  "icons": [
+    {
+      "src": "./icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
