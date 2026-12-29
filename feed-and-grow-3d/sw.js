@@ -1,4 +1,4 @@
-const CACHE_NAME = 'feed-grow-ocean3d-v9';
+const CACHE_NAME = 'feed-grow-ocean3d-v10';
 const PRECACHE = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const PRECACHE = [
   './icons/icon-180.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/wordmark.webp',
 ];
 
 self.addEventListener('install', (event) => {
